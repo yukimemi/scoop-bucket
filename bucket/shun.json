@@ -1,12 +1,12 @@
 {
-  "version": "5.6.15",
+  "version": "5.6.16",
   "description": "A cross-platform keyboard-driven minimal launcher (like Alfred/Raycast)",
   "homepage": "https://github.com/yukimemi/shun",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/yukimemi/shun/releases/download/v5.6.15/shun-windows-x64.zip",
-      "hash": "ad474349885755e284306d1b0955ee2dc9d77125fac65985eb4a1aa12aa4a43a"
+      "url": "https://github.com/yukimemi/shun/releases/download/v5.6.16/shun-windows-x64.zip",
+      "hash": "d6fc668988d0c73c7f7016b9a043d4aef7c9c6fbdf5b51efdabbdd0f83fb2f01"
     }
   },
   "bin": "shun.exe",
